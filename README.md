@@ -11,4 +11,4 @@ Welcome to my GitHub profile!
 ![RICKYGT's GitHub stats](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RICKYGT&theme=radical)
 
 ## 🔗 Links
-- 🌐 Website: [rickygt.com](https://rickygt.com)
+- 🌐 Website: [rickygt.com](https://rickyrgt.com)
